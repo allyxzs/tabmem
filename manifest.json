@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "TabMem — Organizador inteligente de abas",
+  "short_name": "TabMem",
+  "version": "1.0.0",
+  "description": "Organize abas por assunto, salve sessões e retome seu trabalho quando quiser.",
+  "permissions": ["tabs", "tabGroups"],
+  "background": {"service_worker": "src/background.js", "type": "module"},
+  "action": {"default_title": "Abrir TabMem", "default_icon": {"16":"assets/icon16.png","32":"assets/icon32.png","48":"assets/icon48.png","128":"assets/icon128.png"}},
+  "icons": {"16":"assets/icon16.png","32":"assets/icon32.png","48":"assets/icon48.png","128":"assets/icon128.png"}
+}
